@@ -1,0 +1,14 @@
+[
+    {
+        "sobject": "Style__c",
+        "files": [
+            "Style__c.json"
+        ]
+    },
+    {
+        "sobject": "Belt__c",
+        "files": [
+            "Belt__c.json"
+        ]
+    }
+]

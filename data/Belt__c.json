@@ -1,0 +1,154 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "Belt__c",
+                "referenceId": "Belt__cRef1"
+            },
+            "Name": "Branca",
+            "Degree__c": 0,
+            "Sort_Order__c": 1,
+            "Style__c": "@Style__cRef1"
+        },
+        {
+            "attributes": {
+                "type": "Belt__c",
+                "referenceId": "Belt__cRef2"
+            },
+            "Name": "Amarela",
+            "Degree__c": 0,
+            "Sort_Order__c": 2,
+            "Style__c": "@Style__cRef1"
+        },
+        {
+            "attributes": {
+                "type": "Belt__c",
+                "referenceId": "Belt__cRef3"
+            },
+            "Name": "Laranja",
+            "Degree__c": 0,
+            "Sort_Order__c": 3,
+            "Style__c": "@Style__cRef1"
+        },
+        {
+            "attributes": {
+                "type": "Belt__c",
+                "referenceId": "Belt__cRef4"
+            },
+            "Name": "Jade",
+            "Degree__c": 0,
+            "Sort_Order__c": 4,
+            "Style__c": "@Style__cRef1"
+        },
+        {
+            "attributes": {
+                "type": "Belt__c",
+                "referenceId": "Belt__cRef5"
+            },
+            "Name": "Verde",
+            "Degree__c": 0,
+            "Sort_Order__c": 5,
+            "Style__c": "@Style__cRef1"
+        },
+        {
+            "attributes": {
+                "type": "Belt__c",
+                "referenceId": "Belt__cRef6"
+            },
+            "Name": "Roxa",
+            "Degree__c": 0,
+            "Sort_Order__c": 6,
+            "Style__c": "@Style__cRef1"
+        },
+        {
+            "attributes": {
+                "type": "Belt__c",
+                "referenceId": "Belt__cRef7"
+            },
+            "Name": "Vermelha",
+            "Degree__c": 0,
+            "Sort_Order__c": 7,
+            "Style__c": "@Style__cRef1"
+        },
+        {
+            "attributes": {
+                "type": "Belt__c",
+                "referenceId": "Belt__cRef8"
+            },
+            "Name": "Marrom",
+            "Degree__c": 0,
+            "Sort_Order__c": 8,
+            "Style__c": "@Style__cRef1"
+        },
+        {
+            "attributes": {
+                "type": "Belt__c",
+                "referenceId": "Belt__cRef9"
+            },
+            "Name": "Marrom Avançado",
+            "Degree__c": 0,
+            "Sort_Order__c": 9,
+            "Style__c": "@Style__cRef1"
+        },
+        {
+            "attributes": {
+                "type": "Belt__c",
+                "referenceId": "Belt__cRef10"
+            },
+            "Name": "Preta",
+            "Degree__c": 0,
+            "Sort_Order__c": 10,
+            "Style__c": "@Style__cRef1"
+        },
+        {
+            "attributes": {
+                "type": "Belt__c",
+                "referenceId": "Belt__cRef11"
+            },
+            "Name": "Branca",
+            "Degree__c": 0,
+            "Sort_Order__c": 1,
+            "Style__c": "@Style__cRef2"
+        },
+        {
+            "attributes": {
+                "type": "Belt__c",
+                "referenceId": "Belt__cRef12"
+            },
+            "Name": "Amarela",
+            "Degree__c": 0,
+            "Sort_Order__c": 2,
+            "Style__c": "@Style__cRef2"
+        },
+        {
+            "attributes": {
+                "type": "Belt__c",
+                "referenceId": "Belt__cRef13"
+            },
+            "Name": "Laranja",
+            "Degree__c": 0,
+            "Sort_Order__c": 3,
+            "Style__c": "@Style__cRef2"
+        },
+        {
+            "attributes": {
+                "type": "Belt__c",
+                "referenceId": "Belt__cRef14"
+            },
+            "Name": "Verde",
+            "Degree__c": 0,
+            "Sort_Order__c": 4,
+            "Style__c": "@Style__cRef2"
+        },
+        {
+            "attributes": {
+                "type": "Belt__c",
+                "referenceId": "Belt__cRef15"
+            },
+            "Name": "Azul",
+            "Degree__c": 0,
+            "Sort_Order__c": 5,
+            "Style__c": "@Style__cRef2"
+        }
+    ]
+}

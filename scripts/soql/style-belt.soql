@@ -1,0 +1,21 @@
+// Export of Style__c and Belt__c records.
+// Select one query and run: SFDX: Execute SOQL Query with Currently Selected Text
+
+// 1) Parent-child (for sf data export tree): each Style with its Belts.
+//    Style__c is left out of the subquery: the nesting already links each Belt to its Style.
+SELECT Id, Name, Active__c,
+    (SELECT Id, Name, Color__c, Degree__c, Sort_Order__c
+     FROM Belts__r
+     ORDER BY Sort_Order__c)
+FROM Style__c
+ORDER BY Name
+
+// 2) Style__c only (flat, for CSV)
+SELECT Id, Name, Active__c
+FROM Style__c
+ORDER BY Name
+
+// 3) Belt__c only (flat, for CSV), with the parent Style name
+SELECT Id, Name, Color__c, Degree__c, Sort_Order__c, Style__c, Style__r.Name
+FROM Belt__c
+ORDER BY Style__r.Name, Sort_Order__c

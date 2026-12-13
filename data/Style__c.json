@@ -1,0 +1,20 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "Style__c",
+                "referenceId": "Style__cRef1"
+            },
+            "Name": "Choy Lay Fut",
+            "Active__c": true
+        },
+        {
+            "attributes": {
+                "type": "Style__c",
+                "referenceId": "Style__cRef2"
+            },
+            "Name": "Hung Gar",
+            "Active__c": true
+        }
+    ]
+}
